@@ -1,0 +1,9 @@
+Kamu builder entry make.fun. Bounty: Kitchen Candle: An Inspired-by Mahogany Teakwood Recipe, slug u-jackxyz72-kitchen-candle-an-inspired-by-mahogany-acf1684a, ENTRY 3 (terakhir; entries_made=2, can_submit true, deadline 2026-12-17T12:00:00Z / 19:00 WIB). Entry1 rank 3790 score 468034, entry2 belum terlihat ronde — jauh zona bayar, entry3 konsep BERBEDA lebih kuat. JANGAN buka/baca direktori entry lama.
+
+Ikuti ~/AGENTS.md + ~/MEMORY.md aturan make.fun + guide ~/workspace/user/files/Makefun.md Bagian 7.
+1. Requirements+deskripsi+brief juri via node ~/workspace/makefun/makefun-api.mjs GET /api/competitions/<slug>/requirements dan /<slug>. Cek repo_url required vs source bundle; repo baru HANYA GitHub-backed.
+2. Leaderboard: analisa ZONA BAYAR (formula terbayar: struktur %, takaran, sudut, panjang; klaster mayoritas; rank/score terbayar terbawah).
+3. Minimal 6 draf formula sudut berbeda, nilai python3 ~/workspace/makefun/rank-drafts.py --bounty 'Kitchen Candle Mahogany Teakwood' --drafts ... Pilih terkuat+paling beda klaster top. Patuhi format persis (persentase total 100%, gram, keamanan, batas panjang).
+4. Kit FRESH https://make.fun/c/<slug>/kit ke ~/workspace/makefun/candle-e3-0358-kit, entry direktori BARU ~/workspace/makefun/candle-e3-0358. Flag execution-risk → abandon + rebuild nol direktori baru, jangan sentuh karantina.
+5. main.py tulis entry.txt persis ke $MAKEFUN_OUTPUT_DIR, prompt.txt, README badge bila GitHub-backed. Tulis→jalanin→EDIT→jalanin→commit lokal. GitHub-backed: repo publik+About+push. Source: tanpa repo.
+6. JANGAN submit. Handoff: dir entry+kit, judul, teks final persis, repo+commit bila ada, zona bayar singkat, hasil rank, verifikasi+guard PASS. Jangan cetak secret.
